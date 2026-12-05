@@ -17,7 +17,7 @@ Vendor-neutral study guides for Building Management Systems (BMS), built as a st
 | Reference | Glossary (all key terms + abbreviations) and a printable cheat sheet |
 | Interactive tools | Analog scaling, NTC/PT1000, subnet checker, Modbus decoder, PID playground, AHU-01 sequence stepper |
 
-Live site: https://leojai23.github.io/bms-study-guide/
+Live site: https://jeyamb.github.io/bms-study-guide/
 
 ## Open it
 
